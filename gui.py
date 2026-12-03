@@ -1,5 +1,6 @@
 from tkinter import *
 import csv
+import os
 from logic import(
     get_grades,
     calc_avg,
@@ -12,6 +13,24 @@ class Gui:
 
         self.window = window
         self.score_entries = []
+
+        '''
+        Create csv file
+        '''
+
+        if not os.path.exists('grades.csv'):
+            with open('grades.csv', 'w', newline='') as file:
+                writer = csv.writer(file)
+                writer.writerow([
+                    'Name',
+                    'Score1',
+                    'Score2',
+                    'Score3',
+                    'Score4',
+                    'Best',
+                    'Average',
+                    'Grade'
+                ])
 
         '''
         Make student names
