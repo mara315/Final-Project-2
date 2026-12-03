@@ -1,3 +1,6 @@
+# Used the format Lab 10 to make the gui ui. Also used AI to get starter code for the
+# generate_scores and submit functions.
+
 from tkinter import *
 import csv
 import os

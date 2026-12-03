@@ -1,3 +1,5 @@
+# Used code from Lab 2 for the get_grades class
+
 '''
 Grade calculations
 '''
